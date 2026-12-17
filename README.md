@@ -18,7 +18,7 @@
 
 **Real-Time Audio Visualization & AI Sound Analysis Overlay for Android**
 
-**[Website](https://sovis-team.github.io/en/) · [Demo video](https://youtu.be/Rl8BLXjoTv4) · [Download the APK](https://github.com/SOVIS-Team/SoundVisualizer-Android/releases/latest) · [ONE store (Korea only)](https://m.onestore.co.kr/v2/ko-kr/app/0001013096) · [Windows version](https://github.com/SOVIS-Team/SoundVisualizer-Windows) · [Instagram](https://www.instagram.com/sovis.official/)**
+**[Google Play](https://play.google.com/store/apps/details?id=com.sovis.soundvisualizer) · [Website](https://sovis-team.github.io/en/) · [Demo video](https://youtu.be/Rl8BLXjoTv4) · [Download the APK](https://github.com/SOVIS-Team/SoundVisualizer-Android/releases/latest) · [ONE store (Korea only)](https://m.onestore.co.kr/v2/ko-kr/app/0001013096) · [Windows version](https://github.com/SOVIS-Team/SoundVisualizer-Windows) · [Instagram](https://www.instagram.com/sovis.official/)**
 
 </div>
 
@@ -116,7 +116,7 @@ The project is rigorously engineered for high-performance, real-time background 
 
 ## 🚀 Installation & Quick Start
 
-SoundVisualizer is provided as an open-source APK for Android 10 or later. In Korea, you can also install it from **[ONE store](https://m.onestore.co.kr/v2/ko-kr/app/0001013096)**.
+SoundVisualizer runs on Android 10 or later. The easiest way is to install it from **[Google Play](https://play.google.com/store/apps/details?id=com.sovis.soundvisualizer)**, which also brings you new versions. In Korea, you can also install it from **[ONE store](https://m.onestore.co.kr/v2/ko-kr/app/0001013096)**. If you installed it from a store, skip to step 3; to install the open-source APK yourself, start at step 1.
 
 1. Go to the **[GitHub Releases](https://github.com/SOVIS-Team/SoundVisualizer-Android/releases)** page.
 2. Download the latest `SoundVisualizer-vX.Y.Z.apk` file to your phone and open it. Allow installing unknown apps if asked, then install.
